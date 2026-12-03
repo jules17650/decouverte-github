@@ -17,3 +17,4 @@ Ce format n'est **pas une obligation**, mais il offre les **avantages** suivants
 - *Facile à convertir* : peut être exporté en HTML, PDF, Word et d'autres formats.
 
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
+-Jules t'es magnifique
